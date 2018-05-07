@@ -1,6 +1,9 @@
+如果出现不做任务，或者AndYun故障时，可以远程强制重启AndYun
+
+# 视频演示
+
 重启AndYun 的操作视频演示：http://c1.andyun.cn/wiki/03.mp4
 
-如果出现不做任务，或者AndYun故障时，可以远程强制重启AndYun
 
 # 单机控制 - 重启AndYun 
 
