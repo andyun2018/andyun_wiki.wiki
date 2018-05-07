@@ -1,4 +1,6 @@
-欢迎来到 AndYun 云控 知识库
+欢迎来到 AndYun 云控 知识库，请加微信（terry39）
+
+   ![设置标签](contact/terry39.jpeg)
 
 # AndYun 手机云控
 
