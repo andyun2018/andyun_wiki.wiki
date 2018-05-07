@@ -21,5 +21,3 @@
 * 选择目标App在所选的所有手机上打开
 
     ![选择手机控制](dkapp/dkapp_03.jpeg)
-
-![video_01](video/1111111.mp4)
