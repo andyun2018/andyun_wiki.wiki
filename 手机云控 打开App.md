@@ -1,4 +1,4 @@
-打开App 的操作视频演示：http://c1.andyun.cn/wiki/01.mp4
+打开App 的操作视频演示：http://c1.andyun.cn/wiki/02.mp4
 
 # 单机控制 - 打开App 
 
