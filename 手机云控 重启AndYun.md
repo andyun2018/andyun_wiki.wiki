@@ -9,7 +9,7 @@
 
 * 目标手机编号右边的菜单按钮点开，选择"重启AndYun"
 
-    ![选择手机控制](cqandyun/cqandyun_01.jpeg)
+    ![重启AndYun](cqandyun/cqandyun_01.jpeg)
 
 ***
 
@@ -17,4 +17,4 @@
 
 * 勾选多个目标手机，在控制栏中选择批量 "重启AndYun"
 
-    ![选择手机控制](cqandyun/cqandyun_02.jpeg)
+    ![重启AndYun](cqandyun/cqandyun_02.jpeg)

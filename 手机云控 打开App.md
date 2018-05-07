@@ -6,11 +6,11 @@
 
 * 目标手机编号右边的菜单按钮点开，选择"打开APP"
 
-    ![选择手机控制](dkapp/dkapp_02.jpeg)
+    ![打开App](dkapp/dkapp_02.jpeg)
 
 * 选择目标App在此手机上打开
 
-    ![选择手机控制](dkapp/dkapp_03.jpeg)
+    ![打开App](dkapp/dkapp_03.jpeg)
 
 ***
 
@@ -18,8 +18,8 @@
 
 * 勾选多个目标手机，在控制栏中选择批量 "打开App"
 
-    ![选择手机控制](dkapp/dkapp_01.jpeg)
+    ![打开App](dkapp/dkapp_01.jpeg)
 
 * 选择目标App在所选的所有手机上打开
 
-    ![选择手机控制](dkapp/dkapp_03.jpeg)
+    ![打开App](dkapp/dkapp_03.jpeg)
